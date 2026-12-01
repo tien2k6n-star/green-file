@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>慢遊台灣｜台灣旅遊介紹</title>
+
+<style>
+/* 基本設定 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, "Noto Sans TC", sans-serif;
+  background: #f5f3eb;
+  color: #34443b;
+  line-height: 1.7;
+}
+
+/* 網站上方 */
+header {
+  background: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #47745a;
+}
+
+nav a {
+  text-decoration: none;
+  color: #34443b;
+  margin-left: 18px;
+}
+
+/* 首頁介紹 */
+.hero {
+  padding: 85px 10%;
+  background: linear-gradient(120deg, #426b53, #a8b99b);
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 25px;
+}
+
+.main-button {
+  display: inline-block;
+  background: #f0e5bd;
+  color: #34443b;
+  padding: 10px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+/* 景點介紹 */
+section {
+  padding: 55px 8%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.places {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.place-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px #00000012;
+}
+
+.place-picture {
+  height: 170px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 55px;
+  background: #dce6d7;
+}
+
+.place-card:nth-child(2) .place-picture {
+  background: #dce8e9;
+}
+
+.place-card:nth-child(3) .place-picture {
+  background: #e5e2d1;
+}
+
+.place-card:nth-child(4) .place-picture {
+  background: #eadfd0;
+}
+
+.place-info {
+  padding: 20px;
+}
+
+.place-info h3 {
+  margin-top: 0;
+  color: #47745a;
+}
+
+.place-info a {
+  color: #47745a;
+}
+
+/* 我的旅遊心得 */
+.about {
+  background: #e8ecdf;
+  text-align: center;
+}
+
+.about p {
+  max-width: 650px;
+  margin: auto;
+}
+
+/* 頁尾 */
+footer {
+  background: #344d3c;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* 手機版 */
+@media (max-width: 650px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0 6px;
+    font-size: 14px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .places {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 網站標題與導覽 -->
+<header>
+  <div class="logo">🌿 慢遊台灣</div>
+  <nav>
+    <a href="#home">首頁</a>
+    <a href="#places">旅遊景點</a>
+    <a href="#about">旅遊心得</a>
+  </nav>
+</header>
+
+<!-- 首頁 -->
+<div class="hero" id="home">
+  <h1>慢慢旅行，認識台灣</h1>
+  <p>
+    台灣有美麗的山景、湖泊和許多有特色的老街。
+    這個網站介紹我想去參觀的四個地方。
+  </p>
+  <a href="#places" class="main-button">開始探索 →</a>
+</div>
+
+<!-- 四個旅遊景點 -->
+<section id="places">
+  <div class="section-title">
+    <h2>台灣值得一去的地方</h2>
+    <p>四個不同的景點，感受台灣不同的風景。</p>
+  </div>
+
+  <div class="places">
+
+    <div class="place-card">
+      <div class="place-picture">🏮</div>
+      <div class="place-info">
+        <h3>九份老街</h3>
+        <p>九份有很多傳統建築和特色小吃。
+        晚上的燈籠很漂亮，也可以在茶館欣賞山海風景。</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Jiufen+Old+Street"
+        target="_blank">查看地圖 →</a>
+      </div>
+    </div>
+
+    <div class="place-card">
+      <div class="place-picture">🌊</div>
+      <div class="place-info">
+        <h3>日月潭</h3>
+        <p>日月潭是台灣著名的觀光景點。
+        可以搭船、騎腳踏車，也能欣賞湖邊的自然風景。</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Sun+Moon+Lake"
+        target="_blank">查看地圖 →</a>
+      </div>
+    </div>
+
+    <div class="place-card">
+      <div class="place-picture">🌲</div>
+      <div class="place-info">
+        <h3>阿里山</h3>
+        <p>阿里山有森林、雲海和日出。
+        我覺得這裡很適合喜歡大自然和拍照的人。</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Alishan"
+        target="_blank">查看地圖 →</a>
+      </div>
+    </div>
+
+    <div class="place-card">
+      <div class="place-picture">🏛️</div>
+      <div class="place-info">
+        <h3>台南安平</h3>
+        <p>安平有很多歷史建築和傳統美食。
+        來到這裡可以了解台灣的歷史，也能品嚐台南小吃。</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Anping+Tainan"
+        target="_blank">查看地圖 →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 個人心得 -->
+<section class="about" id="about">
+  <h2>我的旅遊心得</h2>
+  <p>
+    我來台灣生活之後，發現台灣有很多值得參觀的地方。
+    每個城市都有自己的特色。
+    我希望以後有時間可以去更多地方旅行，
+    認識不同的文化，也拍下美麗的照片。
+  </p>
+</section>
+
+<footer>
+  <p>慢遊台灣｜Taiwan Travel</p>
+  <p>用旅行認識台灣，用照片記錄生活。</p>
+</footer>
+
+</body>
+</html>
