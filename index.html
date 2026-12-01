@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>綠色生活｜守護地球</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f9f5;
+  color: #263b30;
+  line-height: 1.7;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: white;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #32734c;
+}
+
+nav a {
+  text-decoration: none;
+  color: #42594a;
+  margin-left: 22px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #76a77b;
+}
+
+.hero {
+  min-height: 470px;
+  padding: 100px 10%;
+  background:
+  linear-gradient(90deg, rgba(15,50,34,.85), rgba(15,50,34,.2)),
+  url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1600");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 48px;
+  max-width: 550px;
+  line-height: 1.3;
+}
+
+.hero p {
+  margin: 20px 0;
+  max-width: 480px;
+}
+
+.btn {
+  display: inline-block;
+  background: #b5d6a7;
+  color: #23402c;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+section {
+  padding: 65px 9%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-title h2 {
+  font-size: 30px;
+  color: #315d40;
+}
+
+.section-title p {
+  color: #7b8b7d;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,.06);
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+}
+
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card h3 {
+  color: #39714b;
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: #68766c;
+  font-size: 14px;
+}
+
+.tips {
+  background: #eaf1e7;
+}
+
+.tip-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.tip {
+  background: white;
+  padding: 23px;
+  border-radius: 10px;
+}
+
+.tip h3 {
+  color: #39714b;
+  margin-bottom: 7px;
+}
+
+.action {
+  text-align: center;
+  background: #315d40;
+  color: white;
+}
+
+.action h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.action p {
+  margin-bottom: 23px;
+}
+
+footer {
+  text-align: center;
+  padding: 22px;
+  color: #819084;
+  font-size: 13px;
+}
+
+@media (max-width: 650px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0 7px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .cards, .tip-list {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🌿 綠色生活</div>
+  <nav>
+    <a href="#home">首頁</a>
+    <a href="#problem">環境問題</a>
+    <a href="#tips">環保方法</a>
+    <a href="#join">加入我們</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+<h1>愛護地球，從我做起！<br>一起創造綠色未來。</h1>
+  <p>
+    保護環境，不必等待某一天。
+    每一個小小的選擇，都能為地球帶來改變。
+  </p>
+  <a href="#tips" class="btn">開始綠色生活 →</a>
+</div>
+
+<section id="problem">
+  <div class="section-title">
+    <h2>我們的地球正在面臨什麼？</h2>
+    <p>了解環境問題，才能找到改變的方法。</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=700" alt="空氣污染">
+      <div class="card-content">
+        <h3>空氣污染</h3>
+        <p>工廠排放和汽車廢氣影響空氣品質，也威脅人類健康。</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1484291470158-b8f8d608850d?w=700" alt="海洋污染">
+      <div class="card-content">
+        <h3>海洋污染</h3>
+        <p>塑膠垃圾進入海洋，傷害海洋生物，也破壞生態環境。</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=700" alt="森林">
+      <div class="card-content">
+        <h3>森林減少</h3>
+        <p>森林遭到破壞，讓許多動植物失去家園。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tips" id="tips">
+  <div class="section-title">
+    <h2>四個簡單的環保行動</h2>
+    <p>從日常生活做起，讓環保成為一種習慣。</p>
+  </div>
+
+  <div class="tip-list">
+    <div class="tip">
+      <h3>♻️ 減少塑膠</h3>
+      <p>自備環保袋和水壺，減少一次性用品。</p>
+    </div>
+
+    <div class="tip">
+      <h3>💧 節約用水</h3>
+      <p>隨手關閉水龍頭，不浪費珍貴的水資源。</p>
+    </div>
+
+    <div class="tip">
+      <h3>💡 節約能源</h3>
+      <p>離開房間時關燈，減少不必要的用電。</p>
+    </div>
+
+    <div class="tip">
+      <h3>🌳 愛護森林</h3>
+      <p>多種植植物，珍惜森林和自然資源。</p>
+    </div>
+  </div>
+</section>
+
+<section class="action" id="join">
+  <h2>讓我們一起守護地球！</h2>
+  <p>今天的一個小行動，就是明天的一大改變。</p>
+  <a href="#home" class="btn">一起加入行動 →</a>
+</section>
+
+<footer>
+  © 2026 綠色生活 Green Life ｜ 愛護地球，從我做起。
+</footer>
+
+</body>
+</html>
